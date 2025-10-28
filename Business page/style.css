@@ -1,0 +1,166 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("backgroud.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+
+footer {
+  display: flex;
+  color: white;
+  padding: 10px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+
+footer li {
+  list-style: none;
+  display: inline;
+  padding: 5px;
+  transition: all 0.3s ease;
+  
+}
+
+footer a {
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+  
+}
+
+footer h1 {
+  align-items: center;
+  display: flex;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 35px;
+}
+
+
+.part-one {
+  margin-left: 50px;
+  justify-content: space-between;
+}
+
+.part-one li {
+  margin-left: 35px;
+  text-transform: uppercase;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.part-one,
+.part-two {
+  min-width: 200px;
+  display: flex;
+}
+
+.part-two {
+  margin-right: 50px;
+  justify-content: space-between;
+}
+
+.part-two li {
+  margin-right: 35px;
+  text-transform: uppercase;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.border-white {
+  border: 1px solid white;
+  padding: 5px;
+  transition: all 0.3s ease;
+}
+
+.text {
+  margin-left: 140px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.text h1 {
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 50px;
+  margin-bottom: -25px;
+}
+
+.text p {
+  color: white;
+  margin-top: 20px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+}
+
+.text button {
+  width: 115px;
+  height: 35px;
+  margin-top: 13px;
+  border: none;
+  background: #3799de;
+  color: white;
+  border-radius: 5px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: none;
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+i {
+  background-color: #ffffff;
+  color: #3799de;
+  padding: 6px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/*Animaçoões*/
+
+a:hover {
+  color: #3799de;
+}
+
+li:hover{
+    border-radius: 8px;
+}
+
+
+i:hover{
+    color: #ffff;
+    background: #3799de;
+    transform: scale(1.05);
+}
+
+button:hover{
+    transform: scale(1.05);
+    font-size: 12px;
+    background: #ffffff;
+    color: #3799de;
+}
